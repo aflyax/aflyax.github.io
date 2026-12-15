@@ -1,0 +1,92 @@
+[
+  {
+    "id": "01",
+    "prompt": "Use case: precise-object-edit. Technical material extraction for a 3D Go-stone model.\nConvert this reference vintage clamshell stone into a flat square BASE-COLOR TEXTURE MAP. Preserve its aged creamy ivory and muted honey/tobacco brown colors and distinctive near-vertical bands, irregular stripe widths and spacing, and delicate subordinate parallel shell lines. Continue the material across the ENTIRE square edge to edge.\nRemove ALL stone shape and lighting: no round object, no circle, no rim, no doming, no highlight or reflection, no shadows or darkened edges. Uniform flat illumination. Every variation in brightness is pigment, never surface relief. This is a smooth polished shell pigment texture, not wood, no pores or knots. Keep the reference's strong cream/brown contrast. Opaque square texture, no text.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "02",
+    "prompt": "Use case: precise-object-edit. Technical material extraction for a 3D Go-stone model.\nConvert this reference vintage clamshell stone into a flat square BASE-COLOR TEXTURE MAP. Preserve its aged creamy ivory and muted honey/tobacco brown colors and distinctive diagonal bands running from lower left to upper right, irregular stripe widths and spacing, and delicate subordinate parallel shell lines. Continue the material across the ENTIRE square edge to edge.\nRemove ALL stone shape and lighting: no round object, no circle, no rim, no doming, no highlight or reflection, no shadows or darkened edges. Uniform flat illumination. Every variation in brightness is pigment, never surface relief. This is a smooth polished shell pigment texture, not wood, no pores or knots. Keep the reference's strong cream/brown contrast. Opaque square texture, no text.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "03",
+    "prompt": "Use case: precise-object-edit. Technical material extraction for a 3D Go-stone model.\nConvert this reference vintage clamshell stone into a flat square BASE-COLOR TEXTURE MAP. Preserve its aged creamy ivory and muted honey/tobacco brown colors and distinctive broad gently curving diagonal bands; subtle shallow arcs, no wavy ribbons, irregular stripe widths and spacing, and delicate subordinate parallel shell lines. Continue the material across the ENTIRE square edge to edge.\nRemove ALL stone shape and lighting: no round object, no circle, no rim, no doming, no highlight or reflection, no shadows or darkened edges. Uniform flat illumination. Every variation in brightness is pigment, never surface relief. This is a smooth polished shell pigment texture, not wood, no pores or knots. Keep the reference's strong cream/brown contrast. Opaque square texture, no text.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "04",
+    "prompt": "Use case: precise-object-edit. Technical material extraction for a 3D Go-stone model.\nConvert the reference vintage clamshell stone into a flat square BASE-COLOR TEXTURE MAP. Retain its warm ivory and muted tobacco/honey brown pigment colors, irregular brown stripe widths, spacing, and very fine natural shell lines. Fill the ENTIRE square edge to edge with this material, continuing the near-horizontal stripes across it.\nRemove ALL object geometry and lighting: no circle, stone outline, curved rim, border, doming, highlight, reflection, shadows, darkened edges, perspective, wrinkles, or grooves. This is a perfectly flat, uniformly lit material swatch; any light/dark difference must come solely from pigment bands. No wood pores or knots. All shell lines run mostly straight with only slight natural curvature, no waves. Use the reference's strong cream/brown contrast. Opaque square texture, no text.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "05",
+    "prompt": "Use case: product-mockup. Production BASE-COLOR MATERIAL MAP for a vintage clamshell Go stone. The reference is the approved material/color palette only. Create a genuinely DIFFERENT natural shell growth-band arrangement: Eight mostly straight horizontal growth bands of varied widths. Two rich muted tobacco bands are separated by several ivory and thin honey layers. Uneven, natural spacing; no large empty center. Warm aged ivory, muted honey and tobacco brown; strong cream/brown contrast like the reference. Very fine natural shell lamellae within the larger bands. Pigment within smooth shell, no grooves. A flat square material swatch fills the entire frame edge to edge. Completely uniform unshaded illumination: no object shape, doming, rim, reflection, highlight, shadow, vignette, or border. No wood pores, knots, sine waves, text or labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "06",
+    "prompt": "Use case: product-mockup. Production BASE-COLOR MATERIAL MAP for a vintage clamshell Go stone. The reference is the approved material/color palette only. Create a genuinely DIFFERENT natural shell growth-band arrangement: Eleven near-vertical fine and medium brown bands, irregularly grouped into three clusters. Creamy ivory gaps; one slightly wider caramel band off-center. Clear contrast at small sizes. Warm aged ivory, muted honey and tobacco brown; strong cream/brown contrast like the reference. Very fine natural shell lamellae within the larger bands. Pigment within smooth shell, no grooves. A flat square material swatch fills the entire frame edge to edge. Completely uniform unshaded illumination: no object shape, doming, rim, reflection, highlight, shadow, vignette, or border. No wood pores, knots, sine waves, text or labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "07",
+    "prompt": "Use case: product-mockup. Production BASE-COLOR MATERIAL MAP for a vintage clamshell Go stone. The reference is the approved material/color palette only. Create a genuinely DIFFERENT natural shell growth-band arrangement: Five broad, gently slanting tan-brown bands, each made of closely nested fine shell lines. Some faded breaks in the pigment; ivory space between bands. Not wood grain. Warm aged ivory, muted honey and tobacco brown; strong cream/brown contrast like the reference. Very fine natural shell lamellae within the larger bands. Pigment within smooth shell, no grooves. A flat square material swatch fills the entire frame edge to edge. Completely uniform unshaded illumination: no object shape, doming, rim, reflection, highlight, shadow, vignette, or border. No wood pores, knots, sine waves, text or labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "08",
+    "prompt": "Use case: product-mockup. Production BASE-COLOR MATERIAL MAP for a vintage clamshell Go stone. The reference is the approved material/color palette only. Create a genuinely DIFFERENT natural shell growth-band arrangement: Nine nearly straight horizontal shell layers, with thin dark brown hairlines adjacent to broader translucent honey bands. One ivory gap wider than the others; no symmetry. Warm aged ivory, muted honey and tobacco brown; strong cream/brown contrast like the reference. Very fine natural shell lamellae within the larger bands. Pigment within smooth shell, no grooves. A flat square material swatch fills the entire frame edge to edge. Completely uniform unshaded illumination: no object shape, doming, rim, reflection, highlight, shadow, vignette, or border. No wood pores, knots, sine waves, text or labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "10",
+    "prompt": "Use case: product-mockup. Production BASE-COLOR MATERIAL MAP for a vintage clamshell Go stone. The reference is the approved material/color palette only. Create a genuinely DIFFERENT natural shell growth-band arrangement: Twelve mostly vertical shell growth lines: a mixture of fine dark tobacco lines, medium warm tan bands, and pale translucent honey. Irregular spacing, no regular stripe rhythm. Visibly aged but still light overall. Warm aged ivory, muted honey and tobacco brown; strong cream/brown contrast like the reference. Very fine natural shell lamellae within the larger bands. Pigment within smooth shell, no grooves. A flat square material swatch fills the entire frame edge to edge. Completely uniform unshaded illumination: no object shape, doming, rim, reflection, highlight, shadow, vignette, or border. No wood pores, knots, sine waves, text or labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "11",
+    "prompt": "Use case: product-mockup. Production BASE-COLOR MATERIAL MAP for a vintage clamshell Go stone. The reference is the approved material/color palette only. Create a genuinely DIFFERENT natural shell growth-band arrangement: Six shallow broad arcs of muted honey-brown growth layers over creamy ivory; extremely gentle curvature only, not waves. Alternating widths with delicate subordinate parallel lines and subtle uneven pigment density. Warm aged ivory, muted honey and tobacco brown; strong cream/brown contrast like the reference. Very fine natural shell lamellae within the larger bands. Pigment within smooth shell, no grooves. A flat square material swatch fills the entire frame edge to edge. Completely uniform unshaded illumination: no object shape, doming, rim, reflection, highlight, shadow, vignette, or border. No wood pores, knots, sine waves, text or labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "12",
+    "prompt": "Use case: product-mockup. Production BASE-COLOR MATERIAL MAP for a vintage clamshell Go stone. The reference is the approved material/color palette only. Create a genuinely DIFFERENT natural shell growth-band arrangement: Ten mostly straight oblique warm brown layers with irregular ivory intervals. Two narrow dark accents, several medium caramel bands, and pale fine lamellae. Natural asymmetric grouping, no huge blank white area. Warm aged ivory, muted honey and tobacco brown; strong cream/brown contrast like the reference. Very fine natural shell lamellae within the larger bands. Pigment within smooth shell, no grooves. A flat square material swatch fills the entire frame edge to edge. Completely uniform unshaded illumination: no object shape, doming, rim, reflection, highlight, shadow, vignette, or border. No wood pores, knots, sine waves, text or labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "13",
+    "prompt": "Use case: product-mockup. Production BASE-COLOR MATERIAL MAP for a vintage clamshell Go stone. The reference is the approved material/color palette only. Create a genuinely DIFFERENT natural shell growth-band arrangement: A dense sequence of sixteen fine-to-medium near-horizontal ivory and caramel lamellae with four slightly bolder tobacco lines. Natural uneven spacing and subtle pigment wear, no broad solid bands. Strong enough to read at small sizes. Warm aged ivory, muted honey and tobacco brown; strong cream/brown contrast like the reference. Very fine natural shell lamellae within the larger bands. Pigment within smooth shell, no grooves. A flat square material swatch fills the entire frame edge to edge. Completely uniform unshaded illumination: no object shape, doming, rim, reflection, highlight, shadow, vignette, or border. No wood pores, knots, sine waves, text or labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "14",
+    "prompt": "Use case: product-mockup. Production BASE-COLOR MATERIAL MAP for a vintage clamshell Go stone. The reference is the approved material/color palette only. Create a genuinely DIFFERENT natural shell growth-band arrangement: Six near-vertical broad honey/tan layers, alternating with narrow warm ivory layers, plus fine darker lines at some boundaries. Deliberately unequal widths. Brown covers about 40 percent of the surface, with no large blank patch. Warm aged ivory, muted honey and tobacco brown; strong cream/brown contrast like the reference. Very fine natural shell lamellae within the larger bands. Pigment within smooth shell, no grooves. A flat square material swatch fills the entire frame edge to edge. Completely uniform unshaded illumination: no object shape, doming, rim, reflection, highlight, shadow, vignette, or border. No wood pores, knots, sine waves, text or labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "15",
+    "prompt": "Use case: product-mockup. Production BASE-COLOR MATERIAL MAP for a vintage clamshell Go stone. The reference is the approved material/color palette only. Create a genuinely DIFFERENT natural shell growth-band arrangement: Eight almost straight diagonal muted brown growth bands. Several split naturally into two or three fine parallel lines, while others are softly feathered. Creamy ivory predominates. Unpredictable natural spacing, no repeated motif. Warm aged ivory, muted honey and tobacco brown; strong cream/brown contrast like the reference. Very fine natural shell lamellae within the larger bands. Pigment within smooth shell, no grooves. A flat square material swatch fills the entire frame edge to edge. Completely uniform unshaded illumination: no object shape, doming, rim, reflection, highlight, shadow, vignette, or border. No wood pores, knots, sine waves, text or labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "16",
+    "prompt": "Use case: product-mockup. Production BASE-COLOR MATERIAL MAP for a vintage clamshell Go stone. The reference is the approved material/color palette only. Create a genuinely DIFFERENT natural shell growth-band arrangement: Ten lightly curved but predominantly horizontal shell growth bands. Vary between narrow dark brown lines and broader golden tan bands. Gently taper a few bands across the swatch; no waves or knots. High contrast aged ivory base. Warm aged ivory, muted honey and tobacco brown; strong cream/brown contrast like the reference. Very fine natural shell lamellae within the larger bands. Pigment within smooth shell, no grooves. A flat square material swatch fills the entire frame edge to edge. Completely uniform unshaded illumination: no object shape, doming, rim, reflection, highlight, shadow, vignette, or border. No wood pores, knots, sine waves, text or labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "18",
+    "prompt": "Use case: product-mockup. Production BASE-COLOR MATERIAL MAP for a vintage clamshell Go stone. The reference is the approved material/color palette only. Create a genuinely DIFFERENT natural shell growth-band arrangement: Thirteen mostly straight oblique shell growth layers. Aged cream, light honey, medium tan and narrow muted dark brown accents. Irregularly clustered and asymmetrical; no dominant broad brown strip. Warm aged ivory, muted honey and tobacco brown; strong cream/brown contrast like the reference. Very fine natural shell lamellae within the larger bands. Pigment within smooth shell, no grooves. A flat square material swatch fills the entire frame edge to edge. Completely uniform unshaded illumination: no object shape, doming, rim, reflection, highlight, shadow, vignette, or border. No wood pores, knots, sine waves, text or labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "19",
+    "prompt": "Use case: product-mockup. Production BASE-COLOR MATERIAL MAP for a vintage clamshell Go stone. The reference is the approved material/color palette only. Create a genuinely DIFFERENT natural shell growth-band arrangement: Five broad, softly feathered warm tan layers with many distinct finer brown and ivory lines running inside them. Nearly horizontal, shallow natural curvature only. One off-center narrow tobacco accent. No wavy ribbons. Warm aged ivory, muted honey and tobacco brown; strong cream/brown contrast like the reference. Very fine natural shell lamellae within the larger bands. Pigment within smooth shell, no grooves. A flat square material swatch fills the entire frame edge to edge. Completely uniform unshaded illumination: no object shape, doming, rim, reflection, highlight, shadow, vignette, or border. No wood pores, knots, sine waves, text or labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "20",
+    "prompt": "Use case: product-mockup. Production BASE-COLOR MATERIAL MAP for a vintage clamshell Go stone. The reference is the approved material/color palette only. Create a genuinely DIFFERENT natural shell growth-band arrangement: Nine near-vertical shell layers of different widths, richer honey brown on ivory. Alternate softly faded bands with crisp fine lamellae; uneven spacing and subtle tapering across the surface. Patterned across the whole square. Warm aged ivory, muted honey and tobacco brown; strong cream/brown contrast like the reference. Very fine natural shell lamellae within the larger bands. Pigment within smooth shell, no grooves. A flat square material swatch fills the entire frame edge to edge. Completely uniform unshaded illumination: no object shape, doming, rim, reflection, highlight, shadow, vignette, or border. No wood pores, knots, sine waves, text or labels.",
+    "tool": "built-in image_gen"
+  }
+]
