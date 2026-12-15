@@ -1,0 +1,11 @@
+{
+  "targetHoneySrgb": [242, 193, 108],
+  "darkThresholdLinear": 0.25,
+  "ivoryThresholdLinear": 0.70,
+  "strengthByMaterial": {
+    "05": 0.30,
+    "06": 0.16,
+    "08": 0.18,
+    "14": 0.24
+  }
+}
