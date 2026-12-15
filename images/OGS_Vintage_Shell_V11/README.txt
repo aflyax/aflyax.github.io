@@ -10,6 +10,13 @@ are 180 rendered variations, not 180 independently generated shell sources.
 The material rotates underneath fixed lighting; the stone does not rotate.
 The source-family assignment is balanced against OGS's 19x19 selector.
 
+Brown-tone correction: the darkest pigments in material families 05, 06,
+08 and 14 are softened toward honey/tan before lighting is applied.
+This affects 40 stones; the remaining 140 renders are unchanged. Ivory
+regions, the shared shape and the lighting are preserved. Original source
+maps remain intact; material-tones.json records the correction strengths.
+The 180 OGS image URLs remain the same.
+
 PASTE INTO OGS
 Open index.html and use Copy all 180 URLs, or copy the entire contents of
 OGS_white_URLs.txt into the custom white-stone image URL field in OGS.

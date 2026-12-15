@@ -1,7 +1,7 @@
 {
   "name": "ogs-vintage-shell-v11",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Vintage shell Go stones rendered on one shared form",
   "scripts": {
     "render": "node render.cjs",
