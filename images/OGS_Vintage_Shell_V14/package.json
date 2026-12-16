@@ -1,0 +1,10 @@
+{
+  "name": "ogs-vintage-shell-v14",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "render": "node render.cjs",
+    "verify": "node verify.cjs"
+  },
+  "dependencies": { "sharp": "0.35.5" }
+}
